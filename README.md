@@ -1,6 +1,10 @@
 # Deletion–Contraction Recurrences for Local Flows and Tensions on Non-Orientable Surfaces (`ORB-PHYS-76` / `ARXC-30110`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24704398.svg)](https://doi.org/10.5281/zenodo.24704398)
 [![Unsolved Science PR #3177](https://img.shields.io/badge/unsolved--science-PR%20%233177-blue)](https://github.com/Okidoki9903/unsolved-science/pull/3177)
+
+- **Zenodo Archive (v1.0.0):** [https://doi.org/10.5281/zenodo.24704398](https://doi.org/10.5281/zenodo.24704398) ([Record 24704398](https://zenodo.org/records/24704398))
+- **Concept DOI (all versions):** [https://doi.org/10.5281/zenodo.24704397](https://doi.org/10.5281/zenodo.24704397)
 
 A **self-contained pure Lean 4 (`v4.36.0`) core formalization** and standalone mathematical paper resolving **ORB-PHYS-76** from **OpenProblemBench** (`ARXC-30110`, [`arXiv:2610.11118v1`](https://arxiv.org/abs/2610.11118v1)): universal deletion–contraction recurrences and initial conditions for nowhere-identity local $`\Gamma`$-flows $`q_\Gamma`$ and local $`\Gamma`$-tensions $`p_\Gamma`$ on arbitrary cellularly embedded graphs on orientable and non-orientable surfaces for **every finite group $`\Gamma`$** (both abelian and non-abelian).
 
