@@ -1,5 +1,7 @@
 # Deletion–Contraction Recurrences for Local Flows and Tensions on Non-Orientable Surfaces (`ORB-PHYS-76` / `ARXC-30110`)
 
+[![Verify Lean 4](https://github.com/sntntHb/nonorientable-surface-flows-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/nonorientable-surface-flows-lean4/actions/workflows/verify.yml)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24704398.svg)](https://doi.org/10.5281/zenodo.24704398)
 [![Unsolved Science PR #3177](https://img.shields.io/badge/unsolved--science-PR%20%233177-blue)](https://github.com/Okidoki9903/unsolved-science/pull/3177)
 
